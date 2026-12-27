@@ -14,7 +14,14 @@ a.k{background:none;color:#9ad;font-size:16px;margin-top:8px}
 <body>
 <h1>DÜŞEN ENGELLER</h1>
 <p>Engellerden kaç, Kral Engel'i yen!</p>
-<a href="intent://details?id=com.hyplays.fallingobstacles#Intent;scheme=market;package=com.android.vending;end">OYUNU İNDİR</a>
+<a id="indir" href="https://play.google.com/store/apps/details?id=com.hyplays.fallingobstacles">OYUNU İNDİR</a>
 <a class="k" href="https://play.google.com/store/apps/details?id=com.hyplays.fallingobstacles">Açılmadıysa buraya bas</a>
+<script>
+if (/Android/i.test(navigator.userAgent)) {
+  var magaza = "intent://details?id=com.hyplays.fallingobstacles#Intent;scheme=market;package=com.android.vending;end";
+  document.getElementById("indir").href = magaza;
+  setTimeout(function () { location.href = magaza; }, 600);
+}
+</script>
 </body>
 </html>
